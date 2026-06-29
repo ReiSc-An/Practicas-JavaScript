@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7 - Serie</title>
+</head>
+<body>
+
+<script>
+
+let n = parseInt(prompt("Ingrese la cantidad de números de la serie:"));
+
+let serie = "";
+let cantidad = 1;
+let valor = 0;
+let contador = 0;
+
+while (contador < n) {
+
+    for (let i = 1; i <= cantidad && contador < n; i++) {
+        serie += valor;
+
+        if (contador < n - 1) {
+            serie += ", ";
+        }
+
+        contador++;
+    }
+
+    if (valor == 0) {
+        valor = 1;
+    } else {
+        valor = 0;
+    }
+
+    cantidad++;
+
+}
+
+alert("Los primeros " + n + " números de la serie son:\n" + serie);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2 - Número Primo</title>
+</head>
+<body>
+
+    <h2>Verificar si un número es primo</h2>
+
+    <label>Ingrese un número:</label>
+    <input type="number" id="numero">
+
+    <button onclick="verificarPrimo()">Verificar</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function verificarPrimo() {
+
+            let numero = parseInt(document.getElementById("numero").value);
+            let primo = true;
+
+            if (numero <= 1) {
+                primo = false;
+            } else {
+
+                for (let i = 2; i < numero; i++) {
+
+                    if (numero % i == 0) {
+                        primo = false;
+                        break;
+                    }
+
+                }
+
+            }
+
+            if (primo) {
+                document.getElementById("resultado").innerHTML =
+                    "El número " + numero + " es primo.";
+            } else {
+                document.getElementById("resultado").innerHTML =
+                    "El número " + numero + " no es primo.";
+            }
+
+        }
+    </script>
+
+</body>
+</html>

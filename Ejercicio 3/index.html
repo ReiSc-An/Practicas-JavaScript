@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3 - Suma de Pares e Impares</title>
+</head>
+<body>
+
+<script>
+
+let numero;
+let sumaPares = 0;
+let sumaImpares = 0;
+
+while (true) {
+
+    numero = parseInt(prompt("Ingrese un número (0 para terminar):"));
+
+    if (numero == 0) {
+        break;
+    }
+
+    if (numero % 2 == 0) {
+        sumaPares = sumaPares + numero;
+    } else {
+        sumaImpares = sumaImpares + numero;
+    }
+
+}
+
+alert("Suma de números pares: " + sumaPares +
+      "\nSuma de números impares: " + sumaImpares);
+
+</script>
+
+</body>
+</html>
